@@ -1,0 +1,39 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0}
+body{background:var(--surface-page);font-family:var(--font-sans)}
+.cover{position:relative;width:960px;height:288px;overflow:hidden}
+.cover svg{position:absolute;left:480px;top:0}
+.text{position:absolute;left:40px;bottom:40px;max-width:440px;display:flex;flex-direction:column;gap:16px}
+.name{margin:0;font-size:96px;line-height:.95;font-weight:700;letter-spacing:-0.035em;color:var(--text-primary)}
+.tag{margin:0;font-size:14px;line-height:1.4;color:var(--text-muted)}
+.hero{fill:var(--surface-hero);rx:var(--radius-xl)}
+.lima{fill:var(--lima);rx:var(--radius-lg)}
+.sup{fill:var(--support);rx:var(--radius-lg)}
+.wave{fill:none;stroke:var(--lima);stroke-width:5;stroke-linecap:round}
+</style></head><body>
+<div class="cover">
+  <svg width="480" height="288" viewBox="0 0 480 288" aria-hidden="true">
+    <!--
+      blocks: surface-hero 240×240 (radius-xl), lima 152×112 (radius-lg), support 152×112 (radius-lg)
+      arrangement: one tall slab with two stacked satellites on the right, gaps space-6 (24px)
+      pattern: literal motif (wave) — the three waves of the symbol, because the brand IS the furrow-wave
+      scales: space-6 gaps, radius-xl slab, radius-lg satellites, wave stroke 5 of the symbol's 64 grid ×4
+    -->
+    <rect class="hero" x="40" y="24" width="240" height="240" rx="48"></rect>
+    <rect class="lima" x="304" y="24" width="152" height="112" rx="20"></rect>
+    <rect class="sup" x="304" y="152" width="152" height="112" rx="20"></rect>
+    <g transform="translate(32 16) scale(4)">
+      <path class="wave" d="M14 22c6-6 12-6 18 0s12 6 18 0"></path>
+      <path class="wave" d="M14 32c6-6 12-6 18 0s12 6 18 0"></path>
+      <path class="wave" d="M14 42c6-6 12-6 18 0s12 6 18 0"></path>
+    </g>
+  </svg>
+  <div class="text">
+    <h1 class="name">Sulco<br>Digital</h1>
+    <p class="tag">A gente prepara o terreno pro seu negócio crescer.</p>
+  </div>
+</div>
+<script></script>
+</body></html>

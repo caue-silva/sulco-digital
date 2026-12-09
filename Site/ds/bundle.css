@@ -1,0 +1,29 @@
+/* Sulco Digital — componentes em CSS puro. Usa as variáveis de tokens.css. */
+.sd-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:48px;padding:14px 28px;border-radius:var(--radius-pill);font-family:var(--font-sans);font-size:17px;font-weight:500;line-height:1.2;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.sd-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.sd-btn--primary{background:var(--surface-inverse);color:var(--text-inverse)}
+.sd-btn--primary:hover{background:var(--support);color:var(--on-support)}
+.sd-btn--secondary{background:transparent;color:var(--text-primary);border-color:var(--text-primary)}
+.sd-btn--secondary:hover{background:var(--text-primary);color:var(--surface-page)}
+.sd-btn--accent{background:var(--accent);color:var(--on-accent)}
+.sd-btn--accent:hover{background:var(--papel);color:var(--grafite)}
+.sd-btn svg{width:20px;height:20px;flex:none}
+
+.sd-tag{display:inline-flex;align-items:center;padding:8px 18px;border-radius:var(--radius-pill);font-family:var(--font-sans);font-size:15px;font-weight:500;line-height:1.2;border:1.5px solid var(--border-strong);color:var(--text-primary)}
+.sd-tag--accent{border-color:var(--accent);color:var(--accent)}
+.sd-tag--support{border-color:transparent;background:var(--support);color:var(--on-support)}
+
+.sd-card{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-8);border-radius:var(--radius-lg);background:var(--surface-card);border:1px solid var(--border);color:var(--text-primary);font-family:var(--font-sans)}
+.sd-card__icon{width:48px;height:48px;border-radius:var(--radius-md);background:var(--grafite);color:var(--lima);display:flex;align-items:center;justify-content:center}
+.sd-card__icon svg{width:26px;height:26px}
+.sd-card__title{margin:0;font-size:24px;line-height:1.3;font-weight:700;letter-spacing:-0.015em}
+.sd-card__text{margin:0;font-size:17px;line-height:1.55;color:var(--text-body)}
+
+.sd-eyebrow{font-family:var(--font-sans);font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;line-height:1.2;color:var(--text-muted)}
+
+.sd-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4) var(--space-8);padding:20px var(--space-6);border-bottom:1px solid var(--border);background:var(--surface-page);font-family:var(--font-sans)}
+.sd-nav__logo{display:block;height:40px}
+.sd-nav__logo img{height:40px;width:auto;display:block}
+.sd-nav__links{display:flex;flex-wrap:wrap;gap:var(--space-6);margin:0;padding:0;list-style:none}
+.sd-nav__links a{color:var(--text-primary);text-decoration:none;font-size:16px;font-weight:500}
+.sd-nav__links a:hover{color:var(--link);text-decoration:underline;text-underline-offset:4px}

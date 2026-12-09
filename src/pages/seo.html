@@ -1,0 +1,260 @@
+<!--
+{
+  "path": "/seo/",
+  "scripts": ["/js/home.js"],
+  "title": "SEO em Pilar do Sul e região · Sulco Digital",
+  "description": "O que é SEO e por que ele faz o seu negócio ser encontrado no Google e no mapa. A Sulco Digital cuida do SEO de negócios de Pilar do Sul e região.",
+  "crumbs": [
+    [
+      "Início",
+      "/"
+    ],
+    [
+      "SEO",
+      null
+    ]
+  ],
+  "cta_title": "Bora colocar seu negócio na frente de quem está <span class=\"kw\">procurando.</span>",
+  "cta_text": "Chama no WhatsApp e conta o que você vende e onde. A gente olha como você aparece hoje e responde em até um dia útil.",
+  "cta_msg": "Oi, vim pela página de SEO da Sulco Digital.",
+  "schema": [
+    {
+      "@type": "Service",
+      "name": "SEO para negócios locais",
+      "serviceType": "SEO",
+      "description": "Preparação do site e do Perfil da Empresa no Google para que o negócio seja encontrado por quem procura na região."
+    }
+  ]
+}
+-->
+    <!-- Hero -->
+    <section class="hero wrap" id="topo" aria-labelledby="hero-title">
+      <div class="hero__text">
+        {{breadcrumb}}
+        <h1 id="hero-title" class="hero__title">
+          <span class="sd-eyebrow">SEO em Pilar do Sul e região</span>
+          <span class="display hero__display">Seu negócio na frente de quem já está procurando.</span>
+        </h1>
+        <p class="body-lg hero__lead">SEO é o trabalho de preparar o seu site para o Google entender o que você faz e onde você está. Assim, quando alguém da região procura o que você vende, fica mais fácil achar você.</p>
+        <div class="actions">
+          <a class="sd-btn sd-btn--primary" href="#fale">Quero meu site no Google</a>
+          <a class="sd-btn sd-btn--secondary" href="#como-funciona-seo">Como funciona</a>
+        </div>
+      </div>
+      <div class="hero__panel">
+        <div class="hero__panel-inner seo-test" data-theme="dark">
+          <div class="seo-test__side">
+            <p class="sd-eyebrow">Veja na prática</p>
+            <p class="seo-test__lead">Digite o nome do seu negócio e veja como ele apareceria para quem procura aqui na região.</p>
+            <div class="hm-test">
+              <div class="hm-test__row">
+                <div>
+                  <label for="t-nome">Nome do seu negócio</label>
+                  <input id="t-nome" maxlength="34" value="Padaria Pão da Serra" autocomplete="organization">
+                </div>
+                <div>
+                  <label for="t-seg">O que você vende</label>
+                  <select id="t-seg">
+                    <option data-q="padaria" data-msg="Oi! Vi vocês no Google. Fazem encomenda de bolo pra sábado?">Padaria</option>
+                    <option data-q="dentista" data-msg="Boa tarde, achei vocês no Google. Tem horário essa semana?">Dentista</option>
+                    <option data-q="salão de beleza" data-msg="Oi! Vi no Google, dá pra marcar escova amanhã?">Salão de beleza</option>
+                    <option data-q="oficina mecânica" data-msg="Oi, achei vocês pesquisando. Fazem revisão de freio?">Oficina mecânica</option>
+                    <option data-q="contador" data-msg="Bom dia! Vi o site, vocês abrem MEI?">Contabilidade</option>
+                    <option data-q="loja de roupas" data-msg="Oi! Vi no Google, chegou coleção nova?">Loja de roupas</option>
+                    <option data-q="restaurante" data-msg="Oi, vocês entregam no Campo Verde hoje?">Restaurante</option>
+                    <option data-q="pet shop" data-msg="Oi! Achei pelo Google, tem banho e tosa sábado?">Pet shop</option>
+                    <option data-q="loja agro" data-msg="Oi! Vi vocês no Google. Tem adubo e ração pra entregar no sítio?">Loja agro</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+        <div class="hm-stage">
+            <div class="hm-phone" role="img" aria-label="Simulação de uma busca no Google pelo celular, com o seu negócio no topo e uma mensagem chegando no WhatsApp">
+              <div class="hm-screen" aria-hidden="true">
+                <div class="hm-sbar"><span>9:41</span><span>4G</span></div>
+                <div class="hm-q">{{icon:search}}<span id="qtext">padaria em pilar do sul</span><span class="hm-caret"></span></div>
+                <div class="hm-tabs"><span>Tudo</span><span>Mapas</span><span>Imagens</span><span>Notícias</span></div>
+                <div class="hm-res">
+                  <div class="hm-biz">
+                    <div class="hm-map"><svg viewBox="0 0 300 96" preserveAspectRatio="xMidYMid slice"><path d="M-10 70 Q80 40 150 58 T310 30" stroke="#fff" stroke-width="10" fill="none"/><path d="M60 -10 L90 110" stroke="#fff" stroke-width="7"/><path d="M200 -10 L230 110" stroke="#fff" stroke-width="6"/><path d="M0 22 H300" stroke="#d7e3cf" stroke-width="4"/><g transform="translate(150 22)"><path d="M0 34c0 0-14-13-14-22a14 14 0 0 1 28 0c0 9-14 22-14 22Z" fill="#1e3a2f"/><circle cy="12" r="5" fill="#b8f040"/></g></svg></div>
+                    <div class="hm-biz__in">
+                      <p class="hm-biz__name" id="bname">Padaria Pão da Serra · Pilar do Sul</p>
+                      <p class="hm-biz__meta"><span id="bseg">Padaria</span> · Centro, Pilar do Sul</p>
+                      <p class="hm-biz__meta"><span class="hm-open">Aberto agora</span> · Fecha às 19h</p>
+                      <div class="hm-acts"><span>Site</span><span>Rotas</span><span class="hm-acts__wa">WhatsApp</span></div>
+                    </div>
+                  </div>
+                  <div class="hm-other"><div class="hm-other__t"></div><div></div><div style="width:80%"></div></div>
+                  <div class="hm-other"><div class="hm-other__t" style="width:45%"></div><div></div></div>
+                </div>
+                <div class="hm-msg" id="msg">
+                  <div class="hm-msg__av">{{icon:whatsapp}}</div>
+                  <div><small>WhatsApp · agora</small><span id="mtext">Oi! Vi vocês no Google. Fazem encomenda de bolo pra sábado?</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O que é -->
+    <section class="section section--tight-top" id="o-que-e" aria-labelledby="oque-title">
+      <div class="wrap explain">
+        <header class="section-head">
+          <p class="sd-eyebrow">O que é SEO</p>
+          <h2 id="oque-title" class="h2">O que é SEO, em poucas palavras</h2>
+        </header>
+        <div class="explain__text">
+          <p class="body-lg">Toda vez que alguém faz uma pesquisa, o Google escolhe quais sites mostrar e em que ordem. Ele olha se o site responde bem à pergunta, se abre rápido no celular, se as informações da empresa estão certas e se as pessoas confiam nele.</p>
+          <p class="body-lg">O SEO cuida de cada um desses pontos. Não é truque nem mágica: é deixar o seu site claro para quem procura e para o Google.</p>
+          <div class="search-examples">
+            <p class="caption search-examples__label">O tipo de busca em que o seu negócio pode aparecer</p>
+            <ul class="tag-row">
+              <li class="sd-tag">contador em Pilar do Sul</li>
+              <li class="sd-tag">pet shop perto de mim</li>
+              <li class="sd-tag">material de construção Pilar do Sul</li>
+              <li class="sd-tag">dentista aberto agora</li>
+              <li class="sd-tag">geleia artesanal</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vantagens -->
+    <section class="section section--alt" id="vantagens" aria-labelledby="vantagens-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="sd-eyebrow">Vantagens</p>
+          <h2 id="vantagens-title" class="h2">Por que vale a pena investir em SEO</h2>
+        </header>
+        <div class="benefit-grid">
+          <article class="sd-card">
+            <div class="sd-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3 class="sd-card__title">Cliente que já quer comprar</h3>
+            <p class="sd-card__text">Quem pesquisa no Google já está procurando o que você vende. Você não interrompe ninguém: aparece na hora certa.</p>
+          </article>
+          <article class="sd-card">
+            <div class="sd-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <h3 class="sd-card__title">Seu negócio no mapa</h3>
+            <p class="sd-card__text">Com o Perfil da Empresa no Google em dia, você aparece no mapa com endereço, horário, fotos e o botão de ligar.</p>
+          </article>
+          <article class="sd-card">
+            <div class="sd-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+            <h3 class="sd-card__title">Resultado que se acumula</h3>
+            <p class="sd-card__text">O anúncio para quando a verba acaba. O SEO segue trazendo visita mês após mês, sem você pagar por clique.</p>
+          </article>
+          <article class="sd-card">
+            <div class="sd-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3 class="sd-card__title">Mais confiança</h3>
+            <p class="sd-card__text">Site rápido, com informação certa e bem posicionado passa segurança antes mesmo do primeiro contato.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- O que entra (faixa verde-mata) -->
+    <section class="seo" aria-labelledby="entra-title">
+      <div class="seo__inner" data-theme="dark">
+        <div class="wrap seo__bottom">
+          <div>
+            <header class="section-head">
+              <p class="sd-eyebrow">O que a gente faz</p>
+              <h2 id="entra-title" class="h2">O que entra no trabalho de <span class="kw">SEO.</span></h2>
+            </header>
+            <ul class="checklist">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Pesquisa das palavras que o seu cliente usa para procurar</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Título e texto de cada página escritos para a busca</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Site rápido e fácil de usar no celular</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Perfil da Empresa no Google com endereço, horário e fotos</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dados estruturados: um código que conta ao Google o que é o seu negócio</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Relatório mensal simples, sem termo técnico</span></li>
+            </ul>
+          </div>
+          <div class="seo__note">
+            <p class="body-lg">SEO leva alguns meses para dar resultado firme. A gente explica isso antes de começar e não promete primeiro lugar, porque ninguém manda no Google.</p>
+            <a class="sd-btn sd-btn--accent" href="#fale">Quero meu site no Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section section--alt" id="como-funciona-seo" aria-labelledby="como-seo-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="sd-eyebrow">Como funciona</p>
+          <h2 id="como-seo-title" class="h2">Como funciona o SEO com a Sulco: três passos</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <svg class="step__wave" viewBox="0 0 76 12" aria-hidden="true"><path d="M2 6c6-6 12-6 18 0c6 6 12 6 18 0c6-6 12-6 18 0c6 6 12 6 18 0"/></svg>
+            <h3 class="h3">Diagnóstico</h3>
+            <p>A gente olha como o seu negócio aparece hoje no Google e no mapa, e o que as pessoas da região pesquisam no seu ramo.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <svg class="step__wave" viewBox="0 0 76 12" aria-hidden="true"><path d="M2 6c6-6 12-6 18 0c6 6 12 6 18 0c6-6 12-6 18 0c6 6 12 6 18 0"/></svg>
+            <h3 class="h3">Ajustes</h3>
+            <p>Textos, títulos, velocidade, Perfil da Empresa e dados estruturados. Se você ainda não tem site, a gente faz um já pronto para a busca.</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <svg class="step__wave" viewBox="0 0 76 12" aria-hidden="true"><path d="M2 6c6-6 12-6 18 0c6 6 12 6 18 0c6-6 12-6 18 0c6 6 12 6 18 0"/></svg>
+            <h3 class="h3">Acompanhamento</h3>
+            <p>Todo mês você recebe um relatório simples: quantas pessoas acharam você, por quais buscas e o que vem a seguir.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Leia também -->
+    <section class="section section--flush-bottom" aria-labelledby="rel-title">
+      <div class="wrap">
+        <h2 id="rel-title" class="h3 related__title">Leia também</h2>
+        <ul class="related">
+          <li><a href="/guias/como-aparecer-no-google-maps/">Como aparecer no Google Maps{{icon:arrow-right}}</a></li>
+          <li><a href="/servicos/criacao-de-sites/">Criação de sites que já nascem prontos para o Google{{icon:arrow-right}}</a></li>
+          <li><a href="/projetos/paraguai-ou-eua/">Case: Paraguai ou EUA, landing page feita para a busca{{icon:arrow-right}}</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Perguntas -->
+    <section class="section" id="perguntas-seo" aria-labelledby="perguntas-seo-title">
+      <div class="wrap faq-layout">
+        <header class="section-head">
+          <p class="sd-eyebrow">Perguntas</p>
+          <h2 id="perguntas-seo-title" class="h2">Dúvidas sobre SEO</h2>
+          <p class="body-lg">Ficou alguma? Pergunta no WhatsApp, a gente responde.</p>
+        </header>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>Em quanto tempo meu site aparece no Google?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Depende da concorrência no seu ramo. As primeiras mudanças costumam aparecer em algumas semanas, e o resultado mais firme vem em alguns meses. A gente acompanha e manda um relatório simples todo mês.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Preciso fazer um site novo?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Nem sempre. Se você já tem site, a gente avalia e aproveita o que dá. Se ainda não tem, a gente faz um já preparado para a busca.</p>
+          </details>
+          <details class="faq__item">
+            <summary>SEO é a mesma coisa que anúncio?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Não. O anúncio aparece enquanto você paga por ele. O SEO trabalha para o seu site aparecer nos resultados normais da busca. Os dois juntos funcionam bem, e a gente cuida dos dois.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Vocês garantem o primeiro lugar?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Não. Ninguém controla o Google, então ninguém pode garantir posição. O que a gente garante é o trabalho bem feito e um relatório claro todo mês.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Meu negócio é pequeno. Vale a pena?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <p>Vale. Nas buscas da região, como “perto de mim”, quem disputa espaço são os negócios daqui, não as grandes empresas do país.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    {{cta}}
+

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="{{robots}}">
+  <link rel="canonical" href="{{url}}">
+  <meta name="theme-color" content="#F4F3EE">
+  <meta property="og:site_name" content="Sulco Digital">
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="https://sulcodigital.com.br/img/og/sulco-digital.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sulco Digital: a gente prepara o terreno pro seu negócio crescer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/ds/logos/sulco-simbolo-grafite.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
+  <link rel="preload" href="/ds/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/ds/fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/ds/tokens.css">
+  <link rel="stylesheet" href="/ds/bundle.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="application/ld+json">
+{{jsonld}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+{{header}}
+
+  <main id="conteudo">
+{{content}}
+  </main>
+
+{{footer}}
+
+{{float}}
+
+  <script src="/js/main.js" defer></script>{{scripts}}
+</body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "manifestVersion": 3,
+  "name": "Sulco Digital",
+  "namespace": "Sulco",
+  "files": [
+    "assets/Logos/README.md",
+    "components/Button/README.md",
+    "components/NavBar/README.md",
+    "components/ServiceCard/README.md",
+    "components/Tag/README.md",
+    "components/bundle.css",
+    "fonts/space-grotesk-latin-400-normal.woff2",
+    "fonts/space-grotesk-latin-500-normal.woff2",
+    "fonts/space-grotesk-latin-700-normal.woff2",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Ações",
+      "summary": "Botão em pílula para chamadas de ação, em três variantes: primário, secundário e destaque."
+    },
+    {
+      "name": "NavBar",
+      "group": "Navegação",
+      "summary": "Barra de navegação do site: logo à esquerda, links no meio e o botão de WhatsApp à direita."
+    },
+    {
+      "name": "ServiceCard",
+      "group": "Conteúdo",
+      "summary": "Cartão de serviço com ícone, título e uma frase, usado em grade na seção \"Serviços\" do site."
+    },
+    {
+      "name": "Tag",
+      "group": "Conteúdo",
+      "summary": "Etiqueta em pílula para listar serviços, segmentos ou tecnologias, sem ação ao clicar."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "sulco-lockup-fundo-claro.svg",
+        "sulco-lockup-fundo-escuro.svg",
+        "sulco-simbolo-grafite.svg",
+        "sulco-simbolo-lima.svg",
+        "sulco-ondas-mono-grafite.svg",
+        "sulco-ondas-mono-branco.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/sulco-lockup-fundo-claro.svg",
+          "id": "0bb84c3ea41894ab0ea8628eadbd6b8f"
+        },
+        {
+          "path": "assets/Logos/sulco-lockup-fundo-escuro.svg",
+          "id": "d813c55f74e54a6bb24d4fe5d6f8e34f"
+        },
+        {
+          "path": "assets/Logos/sulco-simbolo-grafite.svg",
+          "id": "5214e2cc77c20193b7a4d1fbf9226221"
+        },
+        {
+          "path": "assets/Logos/sulco-simbolo-lima.svg",
+          "id": "957e746a37cfa07d18270c29a12a572e"
+        },
+        {
+          "path": "assets/Logos/sulco-ondas-mono-grafite.svg",
+          "id": "f13e6335e400b01caff82ffb32f9f857"
+        },
+        {
+          "path": "assets/Logos/sulco-ondas-mono-branco.svg",
+          "id": "27af5d7b4ef4647b7f2e9b0a09e3ae33"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/sulco-lockup-fundo-claro.svg": {
+        "store": "blob",
+        "id": "0bb84c3ea41894ab0ea8628eadbd6b8f",
+        "bytes": 9955,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/sulco-lockup-fundo-escuro.svg": {
+        "store": "blob",
+        "id": "d813c55f74e54a6bb24d4fe5d6f8e34f",
+        "bytes": 9955,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/sulco-ondas-mono-branco.svg": {
+        "store": "blob",
+        "id": "27af5d7b4ef4647b7f2e9b0a09e3ae33",
+        "bytes": 403,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/sulco-ondas-mono-grafite.svg": {
+        "store": "blob",
+        "id": "f13e6335e400b01caff82ffb32f9f857",
+        "bytes": 403,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/sulco-simbolo-grafite.svg": {
+        "store": "blob",
+        "id": "5214e2cc77c20193b7a4d1fbf9226221",
+        "bytes": 462,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/sulco-simbolo-lima.svg": {
+        "store": "blob",
+        "id": "957e746a37cfa07d18270c29a12a572e",
+        "bytes": 462,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 21640
+  }
+}
