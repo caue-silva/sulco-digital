@@ -46,7 +46,7 @@ ORG = {
         "opens": "09:00",
         "closes": "18:00",
     }],
-    "sameAs": [INSTAGRAM],
+    "sameAs": [INSTAGRAM, "https://www.google.com/search?kgmid=/g/11_0yyrwty"],
 }
 
 ICONS = {
